@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Name/Value List Manager</title>
+    <link rel="stylesheet" href="style-main.css">
+    <link rel="stylesheet" href="style-0-480.css">
+    <link rel="stylesheet" href="style-769-1279.css">
+</head>
+<body>
+<div class="container">
+    <h2>Test</h2>
+    <form id="pairForm">
+        <div class="input">
+            <div class="wrap_input">
+                <label>
+                    Name/Value Pair
+                    <input name="pair" type="text" placeholder="Name=Value" required/>
+                </label>
+            </div>
+            <button type="submit" class="add-btn">Add</button>
+        </div>
+        <div class="output">
+            <div class="wrap_select">
+                <label>
+                    Name/Value Pair List
+                    <select id="pairList" multiple="multiple" name="type"></select>
+                </label>
+            </div>
+            <div class="buttons">
+                <button type="button" id="sortName">Sort by Name</button>
+                <button type="button" id="sortValue">Sort by Value</button>
+                <button type="button" id="deleteSelected">Delete</button>
+            </div>
+        </div>
+    </form>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>

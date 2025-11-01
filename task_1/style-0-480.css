@@ -1,0 +1,22 @@
+@media screen and (max-width: 480px) {
+    body {
+        font-size: 12px;
+    }
+
+    .container {
+        width: 300px;
+        margin-top: 50px;
+    }
+
+    input, select {
+        font-size: 12px;
+    }
+
+    select {
+        height: 150px;
+    }
+
+    button {
+        font-size: 10px;
+    }
+}
